@@ -1,25 +1,23 @@
-:root {
-    --spoiler-color: #000;
+body {
+    line-height: 1.5;
 }
-  
-p {
-    line-height: 1.5em;
-} 
-  
+
 .post {
     background: #e8eaed;
     padding: 1em;
     border-radius: 1em;
     margin-bottom: 1em;
 }
-  
-.spoiler {
-    background: var(--spoiler-color);
-    color: var(--spoiler-color);
-    transition: all .5s ease-in;
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
 }
-  
-.spoiler:hover {
-    background: initial;
-    color: initial;
+
+summary:hover, summary:focus-visible {
+    text-decoration: underline;
+}
+
+.post[open] p {
+    margin-bottom: 0;
 }

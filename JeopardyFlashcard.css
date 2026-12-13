@@ -1,52 +1,58 @@
-body, html {  
+body {
     margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
 }
 
-:root {
-    --jeopardy-blue: #060CE9;
-    --font-color-main: #fff;
-}
-  
-  
-.card {
-    min-height: 200px;
-    width: min(350px, 75vw);
-    background: var(--jeopardy-blue);
-    color: var(--font-color-main);
-    padding: min(2em, 6vw);
+.flashcard {
+    position: relative;
+    display: block;
+    width: min(414px, 90%);
     margin: 2em auto;
-    overflow-wrap: anywhere;
-    border-radius: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     text-align: center;
+    cursor: pointer;
+}
+
+input {
+    position: absolute;
+    opacity: 0;
+}
+
+.card {
+    display: grid;
+    place-items: center;
+    min-height: 200px;
+    padding: min(2rem, 6vw);
+    background: #060ce9;
+    color: white;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    font-weight: bold;
     text-transform: uppercase;
+    overflow-wrap: anywhere;
     transition: transform .6s;
     transform-style: preserve-3d;
 }
 
-.card:hover {
-    transform: rotateY(180deg);
-}
-  
-.card-back {
-    display: none;
-}
-
-.card:hover .card-front {
-    display: none;
-}
-
-.card:hover .card-back {
-    display: block;
-    transform: rotateY(180deg);
-}
-  
-.card-front,
-.card-back {
+.card-front, .card-back {
+    grid-area: 1 / 1;
     backface-visibility: hidden;
-} 
+}
+
+.card-back, input:checked + .card {
+    transform: rotateY(180deg);
+}
+
+input:not(:checked) + .card .card-back,
+input:checked + .card .card-front {
+    visibility: hidden;
+    transition: visibility 0s .3s;
+}
+
+input:focus-visible + .card {
+    outline: 3px solid black;
+    outline-offset: 4px;
+}
+
+.hint {
+    display: block;
+    margin-top: 1em;
+}

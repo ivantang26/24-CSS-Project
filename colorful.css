@@ -46,8 +46,8 @@ html,body {
 
 }
 
-.button-border:hover .button {
+.button-border:is(:hover, :focus-within) .button {
     color:var(--btn-color-hover);
-    padding: 1,1em 1.6em;
+    text-decoration: underline;
 
 }

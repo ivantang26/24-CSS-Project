@@ -10,16 +10,15 @@
         <link rel="stylesheet" href="JeopardyFlashcard.css">
     </head>
     <body>
-        <div class="card">
-            <div class="card-front">
-                <h2>This now deprecated HTML tag, popular
-                    in the early days of the internet, magically made text 
-                    scroll across the screen 
-                </h2>
-            </div>
-            <div class="card-back">
-                <h2>What is the marquee tag</h2>
-            </div>
-        </div>
+        <label class="flashcard">
+            <input type="checkbox" aria-label="Show answer">
+            <span class="card" aria-live="polite">
+                <span class="card-front">
+                    This deprecated HTML tag made text scroll across the screen.
+                </span>
+                <span class="card-back">What is the &lt;marquee&gt; tag?</span>
+            </span>
+            <span class="hint">Flip the card with a click, tap or Space</span>
+        </label>
     </body>
 </html>

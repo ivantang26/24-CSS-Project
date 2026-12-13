@@ -88,10 +88,21 @@ ul li {
     border-radius: 5px;
 }
 
-.card:hover .card-stats {
+.card:is(:hover, :focus) .card-stats {
     display: flex;
 }
 
-.card:hover {
+.card:is(:hover, :focus) {
     padding-bottom: 0;
+}
+
+.card:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -2px;
+}
+
+@media (hover: none) {
+    .card-stats {
+        display: flex;
+    }
 }
