@@ -10,10 +10,15 @@
         <link rel="stylesheet" href="AdjustableProgressBar.css">
     </head>
     <body>
-        <div class="container">
-            <div class="progress-bar">
-                <div class="prog-status stage-4"></div>
-            </div>
-        </div>
+        <main>
+            <fieldset>
+                <legend>Choose a progress level</legend>
+                <label><input type="radio" name="level" value="25"> 25%</label>
+                <label><input type="radio" name="level" value="50"> 50%</label>
+                <label><input type="radio" name="level" value="75"> 75%</label>
+                <label><input type="radio" name="level" value="100" checked> 100%</label>
+                <div class="progress-bar" aria-hidden="true"></div>
+            </fieldset>
+        </main>
     </body>
-</html> 
+</html>
