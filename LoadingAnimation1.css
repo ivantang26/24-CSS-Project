@@ -35,3 +35,10 @@ html, body {
         width: 1.6em;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .circle {
+        animation: none;
+        background: var(--color-dark);
+    }
+}
