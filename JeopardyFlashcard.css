@@ -44,7 +44,13 @@ input {
 input:not(:checked) + .card .card-back,
 input:checked + .card .card-front {
     visibility: hidden;
-    transition: visibility 0s .3s;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    input:not(:checked) + .card .card-back,
+    input:checked + .card .card-front {
+        transition: visibility 0s .3s;
+    }
 }
 
 input:focus-visible + .card {
@@ -55,4 +61,10 @@ input:focus-visible + .card {
 .hint {
     display: block;
     margin-top: 1em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
 }

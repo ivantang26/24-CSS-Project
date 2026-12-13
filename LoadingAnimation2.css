@@ -38,3 +38,9 @@ html, body {
         transform: rotate(45deg);
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .square {
+        animation: none;
+    }
+}

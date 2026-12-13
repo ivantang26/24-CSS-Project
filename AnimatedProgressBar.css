@@ -43,3 +43,11 @@ html, body {
         background: var(--finish);
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .progress-status {
+        animation: none;
+        width: 100%;
+        background: var(--finish);
+    }
+}

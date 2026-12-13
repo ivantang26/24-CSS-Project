@@ -51,3 +51,9 @@ label:has(:focus-visible) {
 .toggle-input:checked ~ .toggle-switch {
     transform: translateX(calc(var(--toggle-width) - var(--circle-size)));
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .toggle-switch {
+        transition: none;
+    }
+}

@@ -43,3 +43,10 @@ h1:after {
         content: "singing";
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    h1::after {
+        animation: none;
+        content: "coding";
+    }
+}
