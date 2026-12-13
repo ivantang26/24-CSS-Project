@@ -1,52 +1,60 @@
-html, body { 
+body {
     margin: 0;
+    font-family: system-ui, sans-serif;
+}
+
+fieldset {
+    width: min(90%, 36rem);
+    min-width: 0;
+    margin: 3rem auto;
     padding: 0;
+    border: none;
+    text-align: center;
 }
 
-:root {
-    --stage-1: 25%;
-    --stage-2: 50%;
-    --stage-3: 75%;
-    --stage-4: 100%;
-    --progbar-bg: lightgray;
-    --stage-1-bg: red;
-    --stage-2-bg: orangered;
-    --stage-3-bg: greenyellow;
-    --stage-4-bg: green;
+legend {
+    margin-inline: auto;
+    font-weight: bold;
 }
 
-.container {
-    width: 80%;
-    margin: 60px auto;
+label {
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+    padding: .75rem .25rem;
+    cursor: pointer;
+}
+
+input {
+    margin: 0;
 }
 
 .progress-bar {
-    height: 40px;
-    background: var(--progbar-bg);
+    margin-top: .5rem;
+    background: lightgray;
     border-radius: 20px;
 }
 
-.prog-status {
+.progress-bar::before {
+    content: "";
+    display: block;
     height: 40px;
-    border-radius: 20px;
+    border-radius: inherit;
+    width: 100%;
+    background: green;
 }
 
-.stage-1 {
+fieldset:has([value="25"]:checked) .progress-bar::before {
     width: 25%;
-    background: var(--stage-1-bg);
+    background: red;
 }
 
-.stage-2 {
-   width: 50%;
-   background: var(--stage-2-bg);
+fieldset:has([value="50"]:checked) .progress-bar::before {
+    width: 50%;
+    background: orangered;
 }
 
-.stage-3 {
-   width: 75%;
-   background: var(--stage-3-bg);
-}
-
-.stage-4 {
-   width: 100%;
-   background: var(--stage-4-bg);
+fieldset:has([value="75"]:checked) .progress-bar::before {
+    width: 75%;
+    background: greenyellow;
 }
