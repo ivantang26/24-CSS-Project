@@ -8,7 +8,7 @@ html, body {
     --white: #FFFFFF;
     --red: #FC3E32;
     --green: #007E39;
-    --flag-height: 300px;
+    --flag-height: min(300px, 60vw);
 }
 
 .flag-madagascar {

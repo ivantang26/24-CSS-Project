@@ -17,7 +17,12 @@ ul {
     list-style-type: none;
 }
 
+.graph-container {
+    overflow-x: auto;
+}
+
 .graph {
+    min-width: max-content;
     display: grid;
     grid-template-columns: repeat(52, 1fr);
     background: var(--graph-bg);

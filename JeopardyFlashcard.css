@@ -12,12 +12,13 @@ body, html {
   
   
 .card {
-    height: 200px;
-    width: 350px;
+    min-height: 200px;
+    width: min(350px, 75vw);
     background: var(--jeopardy-blue);
     color: var(--font-color-main);
-    padding: 2em;
-    margin: 2em;
+    padding: min(2em, 6vw);
+    margin: 2em auto;
+    overflow-wrap: anywhere;
     border-radius: 10px;
     display: flex;
     justify-content: center;

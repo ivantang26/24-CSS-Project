@@ -6,7 +6,7 @@ html,body {
 
 :root {
     --search-border: #bbb;
-    --searcj-focus-border: #3a71ca;
+    --search-focus-border: #3a71ca;
 }
 
 .hide {
@@ -24,28 +24,28 @@ html,body {
     padding: 2em;
     width: 80%;
     margin: auto;
-    min-width: 320px;
+    box-sizing: border-box;
+    padding-inline: min(2em, 5vw);
 }
 
 .search-bar {
-    width: 30%;
+    width: min(100%, max(30%, 7em));
     line-height: 2;
     border-radius: 4px ;
     border: 1px solid var(--search-border);
-    transition: all .3s;
+    transition: width .3s;
 }
 
 .search-bar:focus {
     width: 100%; 
-    border-color: var(--search-focus-border)
-
+    border-color: var(--search-focus-border);
 }
 
 .search-bar::placeholder {
     font-weight: 200;
 }
 
-.search-bar::focus::placeholder {
+.search-bar:focus::placeholder {
     color: transparent
 
 }
