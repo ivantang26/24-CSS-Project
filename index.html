@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSS Projects · Ivan Tang</title>
+    <meta name="description" content="Try 25 small CSS examples by Ivan Tang, from interactive controls to drawings and animations. See each demo alongside its source.">
+    <link rel="stylesheet" href="gallery.css">
+    <script src="gallery.js" defer></script>
+</head>
+<body>
+    <header>
+        <a class="author" href="https://github.com/ivantang26"><span aria-hidden="true">{ }</span> Ivan Tang</a>
+        <nav aria-label="Resources">
+            <a href="https://youtu.be/TzuWIHGFKCQ">Video tutorial</a>
+            <a href="https://github.com/ivantang26/24-CSS-Project">GitHub</a>
+        </nav>
+    </header>
+    <main>
+        <section class="stage" aria-label="Demo viewer">
+            <div class="heading">
+                <h1>CSS Projects</h1>
+                <a class="jump" href="#index">25 demos ↓</a>
+            </div>
+            <div class="viewer" id="viewer">
+                <div class="toolbar">
+                    <div aria-live="polite">
+                        <span id="number">01</span>
+                        <h2 id="name">Archery target</h2>
+                    </div>
+                    <div class="stepper" hidden>
+                        <button type="button" id="prev" aria-label="Previous demo">←</button>
+                        <button type="button" id="next" aria-label="Next demo">→</button>
+                    </div>
+                </div>
+                <iframe title="Archery target" src="ArcheryTarget.html"></iframe>
+                <div class="links">
+                    <a id="open" href="ArcheryTarget.html">Open demo ↗</a>
+                    <nav aria-label="Source code">
+                        <a id="html" href="https://github.com/ivantang26/24-CSS-Project/blob/main/ArcheryTarget.html">HTML</a>
+                        <a id="css" href="https://github.com/ivantang26/24-CSS-Project/blob/main/ArcheryTarget.css">CSS</a>
+                        <a id="js" hidden>JS</a>
+                    </nav>
+                </div>
+            </div>
+            <p id="tip">Nest four circles and use flexbox to centre each ring inside the next.</p>
+        </section>
+        <nav id="index" aria-label="Demo index">
+            <h2>Project index</h2>
+            <h3>CSS drawing</h3>
+            <ol start="1">
+                <li><a href="ArcheryTarget.html" data-css="ArcheryTarget.css" data-tip="Nest four circles and use flexbox to centre each ring inside the next.">Archery target</a></li>
+                <li><a href="AceOfSpades.html" data-css="AceOfSpades.css" data-tip="Rotate the bottom corner of a grid to mirror the top.">Ace of spades</a></li>
+                <li><a href="4ofHearts.html" data-css="4ofHearts.css" data-tip="Look for a second grid inside the card. It places the four hearts in two rows.">Four of hearts</a></li>
+            </ol>
+            <h3>Controls</h3>
+            <ol start="4">
+                <li><a href="AdjustableProgressBar.html" data-css="AdjustableProgressBar.css" data-tip="Pick a percentage. The :has() selector connects each radio button to the fill width.">Adjustable progress bar</a></li>
+                <li><a href="ToggleSwitch.html" data-css="ToggleSwitch.css" data-tip="Click the switch or focus it and press Space. A checked input moves the knob.">Toggle switch</a></li>
+                <li><a href="ExpandSearchBar.html" data-css="ExpandSearchBar.css" data-tip="Focus the field to expand it. Click outside to shrink it again.">Expanding search bar</a></li>
+                <li><a href="ColourfulButton.html" data-css="colorful.css" data-tip="Hover or focus the button to see its label change against a gradient border.">Colourful button</a></li>
+                <li><a href="JeopardyFlashcard.html" data-css="JeopardyFlashcard.css" data-tip="Flip the card to reveal the answer. Each face occupies the same grid cell.">Jeopardy flashcard</a></li>
+                <li><a href="SpoilerRevealer.html" data-css="SpoilerRevealer.css" data-tip="Open a film title to reveal the spoiler using native HTML disclosure controls.">Spoiler revealer</a></li>
+            </ol>
+            <h3>Layouts</h3>
+            <ol start="10">
+                <li><a href="InstagramStoriesMenu.html" data-css="InstagramStoriesMenu.css" data-tip="Compare the gradient, viewed and live states around each portrait.">Instagram stories menu</a></li>
+                <li><a href="CodepenTile.html" data-css="CodepenTile.css" data-tip="Hover or focus the tile to reveal the stats. Touch devices show them by default.">CodePen tile</a></li>
+                <li><a href="GithubContributionsGraph.html" data-css="GithubContributionsGraph.css" data-js="GithubContributionsGraph.js" data-tip="Scroll across 52 weeks of sample data. Reload to generate another pattern.">GitHub contributions graph</a></li>
+                <li><a href="GithubProfileLayout.html" data-css="GithubProfileLayout.css" data-tip="Resize the window to see the profile adapt. This is a static layout study.">GitHub profile layout</a></li>
+            </ol>
+            <h3>Motion</h3>
+            <ol start="14">
+                <li><a href="LoadingAnimation1.html" data-css="LoadingAnimation1.css" data-tip="Watch the dots pulse as their size and shade change together.">Pulsing dots</a></li>
+                <li><a href="LoadingAnimation2.html" data-css="LoadingAnimation2.css" data-tip="Compare the three squares as each rotates around its centre.">Rotating squares</a></li>
+                <li><a href="LoadingAnimation3.html" data-css="LoadingAnimation3.css" data-tip="A single coloured border segment turns a circle into a spinner.">Spinning ring</a></li>
+                <li><a href="AnimatedProgressBar.html" data-css="AnimatedProgressBar.css" data-tip="Follow the fill colour as the bar grows, pauses and starts again.">Animated progress bar</a></li>
+                <li><a href="WordCarousel.html" data-css="WordCarousel.css" data-tip="Watch the last word change. CSS keyframes update a pseudo-element.">Word carousel</a></li>
+            </ol>
+            <h3>Flags</h3>
+            <ol start="19">
+                <li><a href="FlagofFrance.html" data-css="FlagofFrance.css" data-tip="Three equal grid columns form the blue, white and red stripes.">Flag of France</a></li>
+                <li><a href="FlagofGermany.html" data-css="FlagofGermany.css" data-tip="Set the flex direction to column to stack three equal bands.">Flag of Germany</a></li>
+                <li><a href="FlagofJapan.html" data-css="FlagofJapan.css" data-tip="Flexbox centres the red disc on both axes.">Flag of Japan</a></li>
+                <li><a href="FlagofMadagascar.html" data-css="FlagofMadagascar.css" data-tip="Combine one vertical stripe with two stacked bands.">Flag of Madagascar</a></li>
+                <li><a href="FlagofNiger.html" data-css="FlagofNiger.css" data-tip="Three rows form the stripes. The centre row holds the orange disc.">Flag of Niger</a></li>
+                <li><a href="FlagofSweden.html" data-css="FlagofSweden.css" data-tip="Position the narrow band off centre to form the Nordic cross.">Flag of Sweden</a></li>
+                <li><a href="FlagofSwitzerland.html" data-css="FlagofSwitzerland.css" data-tip="Rotate one of two matching bars to form a cross on a square field.">Flag of Switzerland</a></li>
+            </ol>
+        </nav>
+    </main>
+</body>
+</html>

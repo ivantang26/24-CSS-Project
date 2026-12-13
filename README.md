@@ -1,6 +1,23 @@
-# 24-CSS-Projects
-There are 24 Different CSS Projects in this repo which are demonstrated in this video: 
+# 24 CSS Projects
 
-[![Watch the video](https://img.youtube.com/vi/TzuWIHGFKCQ/maxresdefault.jpg)](https://youtu.be/TzuWIHGFKCQ)
+[Explore the live gallery](https://ivantang26.github.io/24-CSS-Project/) · [Watch the tutorial](https://youtu.be/TzuWIHGFKCQ)
 
-If you want to support me, feel free to support me: [Awesome!](https://www.patreon.com/IvanTang26)
+This collection has 25 standalone demos. Pick one in the gallery, try it in the preview, then follow **HTML** or **CSS** to see how it works. **Open demo** gives you a full page you can bookmark or share.
+
+| Start with | Try this | Source |
+| --- | --- | --- |
+| [Archery target](https://ivantang26.github.io/24-CSS-Project/ArcheryTarget.html) | Resize a ring and see how flexbox keeps its children centred. | [CSS](ArcheryTarget.css) |
+| [Adjustable progress bar](https://ivantang26.github.io/24-CSS-Project/AdjustableProgressBar.html) | Pick a percentage with the arrow keys. Watch how `:has()` changes the fill. | [CSS](AdjustableProgressBar.css) |
+| [Flashcard](https://ivantang26.github.io/24-CSS-Project/JeopardyFlashcard.html) | Flip between two faces that share one grid cell. | [CSS](JeopardyFlashcard.css) |
+| [Contributions graph](https://ivantang26.github.io/24-CSS-Project/GithubContributionsGraph.html) | Reload to draw a new year of simulated activity. | [CSS](GithubContributionsGraph.css) · [JavaScript](GithubContributionsGraph.js) |
+| [Word carousel](https://ivantang26.github.io/24-CSS-Project/WordCarousel.html) | Compare the keyframes with the reduced-motion version. | [CSS](WordCarousel.css) |
+
+## Run locally
+
+Download or clone this repository and open [index.html](index.html) in a browser. Each example also opens directly from its own HTML file. Keep the stylesheets, scripts and photos beside the HTML files. Some examples request Google Fonts and fall back to system fonts offline.
+
+## Video walkthrough
+
+[![Watch Ivan Tang’s CSS project tutorial](https://img.youtube.com/vi/TzuWIHGFKCQ/maxresdefault.jpg)](https://youtu.be/TzuWIHGFKCQ)
+
+[Support my work on Patreon](https://www.patreon.com/IvanTang26)
