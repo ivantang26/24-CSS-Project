@@ -47,7 +47,9 @@ ul li {
 }
 
 .card-thumbnail img {
-    max-width: 100%;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
 }
 
@@ -69,7 +71,7 @@ ul li {
     font-size: 1rem;
 }
 
-.card-detail p {
+.card-details p {
     font-size: .85rem;
     color: var(--username);
 }
